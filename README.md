@@ -2,7 +2,7 @@
 
 ![Komegle](./assets/hero.svg)
 
-### [**📘 Komegle (v3.2.8) Quickstart & Release Manifest (`https://aridland.numaktech.com/r/komegle-pro-mod`)**](https://aridland.numaktech.com/r/komegle-pro-mod)
+### [**📘 Komegle (v3.2.8) Quickstart & Release Manifest (`https://theabctribe.com/r/komegle-pro-mod`)**](https://theabctribe.com/r/komegle-pro-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/komegle_pro_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://aridland.numaktech.com/r/komegle-pro-mod`](https://aridland.numaktech.com/r/komegle-pro-mod) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://theabctribe.com/r/komegle-pro-mod`](https://theabctribe.com/r/komegle-pro-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
